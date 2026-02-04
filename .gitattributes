@@ -1,0 +1,15 @@
+# ==========================================================
+# Tang Nano 20K Labs - .gitattributes
+# ==========================================================
+
+# Normaliza fin de línea (Linux style)
+* text eol=lf
+
+# Indica a GitHub los lenguajes predominantes
+*.v linguist-language=Verilog
+*.sv linguist-language=SystemVerilog
+*.cst linguist-language=Tcl
+*.mk linguist-language=Makefile
+
+# Markdown y documentación
+*.md linguist-language=Markdown

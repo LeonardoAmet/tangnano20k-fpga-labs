@@ -1,0 +1,37 @@
+# ==========================================================
+# Tang Nano 20K Labs - .gitignore
+# Ignora artefactos generados por Yosys, nextpnr y gowin_pack
+# ==========================================================
+
+# Directorios de build y bitstream en cualquier nivel
+**/build/
+**/bit/
+
+# Archivos temporales de herramientas
+*.json
+*.fs
+*.bin
+*.vcd
+*.log
+
+# Archivos temporales del sistema / editor
+*.swp
+*.swo
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de VSCode y entorno
+.vscode/
+.history/
+*.code-workspace
+
+# Archivos Python (si más adelante agregás scripts)
+__pycache__/
+*.pyc
+
+# Archivos comprimidos o descargados
+*.tgz
+*.zip
+*.tar.gz
